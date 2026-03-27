@@ -1,0 +1,6 @@
+.venv/
+output/
+paper/_extracted_images/
+__pycache__/
+*.pyc
+.DS_Store
